@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://legislative-rendering-hour-repeated.trycloudflare.com/vnc.html
+URL       : https://junction-childhood-teenage-framework.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-30 01:53:51
+Created   : 2026-11-30 16:44:30
 =======================================================
