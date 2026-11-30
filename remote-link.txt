@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://designers-miles-broadcasting-possibility.trycloudflare.com/vnc.html
+URL       : https://legislative-rendering-hour-repeated.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 18:38:44
+Created   : 2026-11-30 01:53:51
 =======================================================
